@@ -1,31 +1,39 @@
-# Netflix Content Analysis — Power BI
+# Netflix Content Analysis Dashboard
 
-A portfolio project built from the supplied `netflix_titles.csv` dataset.
+## Project Overview
+This project analyzes Netflix movies and TV shows using Microsoft Power BI. The dashboard provides insights into Netflix's content library, release trends, countries, genres, ratings, and directors.
 
-## Dataset profile
-- Rows: 8,807
-- Columns in original file: 12
-- Movies: 6,131
-- TV Shows: 2,676
-- Distinct non-null country strings: 748
-- Missing values: director 2,634; cast 825; country 831; date_added 10; rating 4
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Dataset
 
-## Files
-- `dataset/netflix_titles_clean.csv` — import-ready dataset with parsed `date_added_date`, `duration_value`, and `duration_unit`.
-- `powerbi/DAX_Measures.dax` — starter measures.
-- `powerbi/POWER_BI_BUILD_GUIDE.md` — report-building instructions.
+## Key Performance Indicators
+- Total Titles
+- Total Movies
+- Total TV Shows
 
-## Build in Power BI Desktop
-1. Open Power BI Desktop.
-2. Select **Get data > Text/CSV** and import `dataset/netflix_titles_clean.csv`.
-3. Rename the imported table to `Netflix`.
-4. Confirm `date_added_date` has the **Date** data type, `release_year` is **Whole number**, and `duration_value` is **Whole number**.
-5. Add the measures from `powerbi/DAX_Measures.dax`.
-6. Build the report using the guide.
-7. Save as `powerbi/Netflix_Dashboard.pbix`.
+## Dashboard Insights
+- Movies vs TV Shows distribution
+- Content by release year
+- Top 10 countries
+- Top 10 genres
+- Netflix titles by rating
+- Top 10 directors
 
-## Important hosting note
-GitHub can host this repository, documentation, screenshots and supporting files. GitHub Pages does not natively execute a Power BI `.pbix` file. To share an interactive Power BI report online, publish it to Power BI Service and use an authorized sharing method. Do not use **Publish to web** for private or sensitive data; it makes the report publicly accessible.
+## Data Cleaning
+- Reviewed missing and inconsistent values.
+- Filtered invalid entries in the content type column.
+- Prepared date and duration fields for analysis.
 
-## Data caveats
-The `country`, `listed_in`, and `director` fields can contain multiple comma-separated values. A basic category chart that counts rows may count a title in multiple categories if the values are split into a bridge table. Document the chosen counting method. Missing values are retained rather than silently guessed.
+## Project Files
+- Power BI dashboard (.pbix)
+- Dashboard screenshot
+- Netflix dataset (if included)
+
+## Author
+MCA Graduate | Aspiring Data Analyst
+
+## Project Objective
+To demonstrate practical skills in data cleaning, data visualization, Power BI, and analytical reporting.
